@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.95
+        ]
+      },
+      "properties": {
+        "id": "road1.jpg_1",
+        "severity": "moderate",
+        "detection_timestamp": "2025-09-04T09:00",
+        "street_name": "gandhi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road1.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.995
+        ]
+      },
+      "properties": {
+        "id": "road1.jpg_2",
+        "severity": "severe",
+        "detection_timestamp": "2025-09-04T09:05",
+        "street_name": "old katpadi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road1.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.95
+        ]
+      },
+      "properties": {
+        "id": "road2.jpg_1",
+        "severity": "moderate",
+        "detection_timestamp": "2025-09-04T09:00",
+        "street_name": "gandhi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road2.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.995
+        ]
+      },
+      "properties": {
+        "id": "road2.jpg_2",
+        "severity": "severe",
+        "detection_timestamp": "2025-09-04T09:05",
+        "street_name": "old katpadi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road2.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.95
+        ]
+      },
+      "properties": {
+        "id": "road3.jpg_1",
+        "severity": "moderate",
+        "detection_timestamp": "2025-09-04T09:00",
+        "street_name": "gandhi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road3.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.145,
+          12.995
+        ]
+      },
+      "properties": {
+        "id": "road3.jpg_2",
+        "severity": "severe",
+        "detection_timestamp": "2025-09-04T09:05",
+        "street_name": "old katpadi road",
+        "street_direction": "East",
+        "image_url": "input_data\\road3.jpg"
+      }
+    }
+  ]
+}
